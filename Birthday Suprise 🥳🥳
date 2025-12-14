@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Sam 💙</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      text-align: center;
+    }
+    .container {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-weight: 300;
+      margin-bottom: 30px;
+      color: #dcdcdc;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 25px;
+      margin: 25px 0;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .message {
+      text-align: left;
+      line-height: 1.8;
+      font-size: 1rem;
+    }
+    .message p {
+      margin-bottom: 15px;
+    }
+    .photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .photos img {
+      width: 100%;
+      border-radius: 15px;
+      object-fit: cover;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+    .music {
+      margin-top: 20px;
+      font-size: 1.1rem;
+      background: rgba(0,0,0,0.3);
+      padding: 15px;
+      border-radius: 15px;
+    }
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #cccccc;
+    }
+    .heart {
+      color: #ff6b81;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Happy Birthday Sam 🎂</h1>
+    <h2>15 December • From someone who loves you endlessly 💙</h2><div class="card message">
+  <p><strong>Happy Birthday to one of the closest persons in my life 🎉🥳</strong></p>
+
+  <p>Jo mujhe utni achi tarah jaanta hai, jitna main khud ko bhi kabhi-kabhi nahi samajh paati…</p>
+
+  <p>Aapke baare mein jo bhi likhu, wo kam hi hoga, kyunki meri life mein aapki importance main kuch words mein explain hi nahi kar sakti 🤍</p>
+
+  <p>You are the only one who handles me, my mood swings, and never complains about them… ever 🫶</p>
+
+  <p>You’re not just my partner, you taught me the true meaning of love 💖</p>
+
+  <p>I can’t imagine my life without you. You are really very special to me — aur mujhe pata hai ye batane ki zarurat bhi nahi hai…</p>
+
+  <p><strong>Just know this, Bacha ❣️</strong><br>
+  I wish you achieve everything you want in life, my star ✨</p>
+
+  <p>May Allah bless you always, Bacha ❣️😘<br>
+  I love you more than you think 💕</p>
+
+  <p><strong>Once again, many many happy returns of the day 🎊🎂</strong></p>
+</div>
+
+<div class="card">
+  <h2>Our Moments 📸</h2>
+  <div class="photos">
+    <!-- Replace image names with the photos you sent -->
+    <img src="photo1.jpg" alt="Sam Photo 1" />
+    <img src="photo2.jpg" alt="Sam Photo 2" />
+    <img src="photo3.jpg" alt="Sam Photo 3" />
+    <img src="photo4.jpg" alt="Sam Photo 4" />
+    <img src="photo5.jpg" alt="Sam Photo 5" />
+  </div>
+</div>
+
+<div class="card music">
+  🎶 <strong>Music Note</strong><br>
+  Please tap your music app and play:<br>
+  <em>"Sukhran Allah" – Salim–Sulaiman, Sonu Nigam & Shreya Ghoshal</em><br>
+  ▶️ Start from <strong>1:22</strong> for the best feeling 💙<br>
+  <small>(Headphones recommended)</small>
+</div>
+
+<div class="footer">
+  Made with love <span class="heart">❤</span> just for you
